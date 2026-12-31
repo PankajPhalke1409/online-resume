@@ -13,8 +13,8 @@ sidebar:
   avatar: pankaj-profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
-  email: pankajphalke09@outlook.com
-  phone: +91 9096003165
+  email: pankaj.phalke1409@gmail.com
+  phone: +91 9356754500
   timezone: Asia/Kolkata # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
   citizenship: Indian
   website: https://pankajphalke1409.github.io/online-resume/ # Include the full website URL, including "http://" or "https://".
@@ -61,11 +61,13 @@ sidebar:
 career-profile:
   title: Career Profile
   summary: |
-    Senior QA Engineer with 7.5+ years of experience in Manual and Automation Testing across Banking, Risk Analytics, ERP, and Enterprise applications. 
-    Strong expertise in Playwright with JavaScript for UI automation, framework development, regression testing, and cross-browser testing. 
-    Experienced in API Testing, SQL validation, CI/CD integration, Agile Scrum methodologies, and end-to-end software testing lifecycle. 
-    Skilled in identifying critical defects, improving software quality, and delivering stable production releases in fast-paced Agile environments. 
-    Proven ability to collaborate with cross-functional teams and deliver high-quality software solutions through strong analytical and problem-solving skills.
+• Software Testing Professional with 8+ years of experience in Manual Testing and Playwright & Selenium Automation across Banking, Insurance, ERP, Pharma and Enterprise applications.
+• 4+ Years of Hands-on Playwright Automation using JavaScript and Selenium WebDriver with Java
+• 4+ Years of Manual and Functional Testing experience.
+• Skilled in UI Automation, API Testing, SQL Validation, CI/CD pipelines, Agile methodologies and cross-browser testing.
+• Experienced in designing and maintaining scalable test automation frameworks using Playwright and Selenium, with strong expertise in UI, API, and end-to-end testing.
+• Strong knowledge of SDLC/STLC, defect lifecycle management, test strategy, and Agile Scrum practices.
+• Strong experience in requirement analysis, risk-based testing, defect management, test strategy, and collaborating with cross-functional teams to deliver high-quality software releases.
 education:
   title: Education
   info:
@@ -79,7 +81,19 @@ education:
 experiences:
   title: Experiences
   info:
-  - role: Senior QA Engineer
+  - role: Senior Associate – Quality Assurance
+    time: April 2026 – Present
+    company: Shekru Labs India Pvt. Ltd. Pune, Pune
+    details: |
+      Worked for Credit Suisse AG (UBS Group) on Banking and Risk Analytics applications.      
+        - Designed and executed detailed test plans, test scenarios, and test cases for insurance business applications, ensuring comprehensive functional and business requirement coverage.
+        - Performed Functional, Regression, Integration, and API testing using Postman, validating application workflows, REST API responses, business rules, and data accuracy.
+        - Collaborated with developers and business teams to analyze requirements, identify functional gaps, clarify business scenarios,and ensure effective defect resolution.
+        - Actively participated in Agile ceremonies, including daily stand-ups, sprint planning, sprint reviews, and retrospectives.
+        - Developed and executed Playwright automation scripts using JavaScript for smoke and regression testing, covering critical insurance business workflows.
+        - Performed end-to-end testing of insurance workflows, including customer management, quotation generation, premium calculation, policy issuance, payment processing, renewals, and claims management.
+        - Leveraged Generative AI tools such as ChatGPT and GitHub Copilot to assist in test scenario generation, test case preparation, test data creation, automation script development, and defect analysis.
+  - role: IT Analyst(Senior QA)
     time: Nov 2021 – Jul 2025
     company: Tata Consultancy Services (TCS), Pune
     details: |
@@ -137,7 +151,11 @@ projects:
     Below are some of the major projects delivered across Banking, Risk Analytics, ERP, Warehouse Management, and Industrial Automation domains using Manual Testing, Playwright Automation, API Testing, and SQL validation.
   assignments:
   
-    - title: RDS (Risk Data Store)
+  - title: Reliable Insurance – Insurance Management System
+  link: "#"
+  tagline: "An insurance management application developed for Reliable Insurance. Worked on manual and functional testing, Playwright automation, API validation, SQL database testing, and end-to-end validation of insurance workflows, including customer management, quotation generation, premium calculation, policy issuance, payments, renewals, and claims management."  
+  
+  - title: RDS (Risk Data Store)
       link: "#"
       tagline: "Banking and Risk Analytics application developed for Credit Suisse AG. Worked on manual testing, Playwright automation, API validation, SQL testing, and end-to-end risk data validation."
 
@@ -226,10 +244,9 @@ recommendations:
   list:
 
     - person: Pankaj Phalke
-      email: pankajphalke09@outlook.com
-      phone: +91-9096003165
-      role: Senior QA Automation Engineer
-      recommendation: References available upon request
+      email: pankaj.phalke1409@gmail.com
+      phone: +91-9356754500
+      role: Senior QA Engineer
 
 Skills:
   title: Skills & Proficiency
@@ -272,4 +289,4 @@ Skills:
       level: 88%
 
 footer: >
-  © 2026 Pankaj Phalke | Software Test Engineer | Playwright Automation Specialist
+  © 2027 Pankaj Phalke | Software Test Engineer | Playwright Automation Specialist
