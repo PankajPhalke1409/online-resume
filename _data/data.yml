@@ -239,8 +239,9 @@ recommendations:
   list:
     - person: Pankaj Phalke
       email: pankaj.phalke1409@gmail.com
-      phone: +91-9356754500
+      phone: "+91-9356754500"
       role: Senior QA Engineer
+      recommendation: "Software Testing Professional with extensive experience in Manual Testing, Automation Testing, API Testing, and Database Validation across enterprise applications."
 
 Skills:
   title: Skills & Proficiency
