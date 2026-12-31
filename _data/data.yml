@@ -140,42 +140,43 @@ certifications:
       credentialid: API-Testing
 
 projects:
-  title: Projects
-  intro: >
-    Below are some of the major projects delivered across Banking, Risk Analytics, ERP, Warehouse Management, and Industrial Automation domains using Manual Testing, Playwright Automation, API Testing, and SQL validation.
-  assignments:
+    projects:
+    title: Projects
+    intro: >
+      Below are some of the major projects delivered across Banking, Insurance, Risk Analytics, ERP, Warehouse Management, and Industrial Automation domains.
+
+    assignments:
+      - title: Reliable Insurance - Insurance Management System
+        link: "#"
+        tagline: "An insurance management application developed for Reliable Insurance. Worked on manual and functional testing, Playwright automation, API validation, SQL database testing, and end-to-end validation of insurance workflows."
+
+      - title: RDS (Risk Data Store)
+        link: "#"
+        tagline: "Banking and Risk Analytics application developed for Credit Suisse AG. Worked on manual testing, Playwright automation, API validation, SQL testing, and end-to-end risk data validation."
+
+      - title: MYRIAD (Manage Your Risk Intelligently And Dynamically)
+        link: "#"
+        tagline: "Enterprise risk management platform used for processing Trade, Risk, and Surface data across downstream systems. Performed functional, integration, API, and database testing."
+
+      - title: HRMS
+        link: "#"
+        tagline: "Web-based Human Resource Management System handling employee management, payroll, attendance, leave, recruitment, and performance tracking."
   
-  - title: Reliable Insurance – Insurance Management System
-  link: "#"
-  tagline: "An insurance management application developed for Reliable Insurance. Worked on manual and functional testing, Playwright automation, API validation, SQL database testing, and end-to-end validation of insurance workflows, including customer management, quotation generation, premium calculation, policy issuance, payments, renewals, and claims management."  
+      - title: rTracker
+        link: "#"
+        tagline: "Pharma Track & Trace system for supply chain tracking, government reporting, product verification, and data management for Alkem Laboratories."
+
+      - title: REOSYS - Total ERP
+        link: "#"
+        tagline: "Windows-based ERP application used for billing, inventory management, quotation handling, invoicing, stock management, and manufacturing workflows."
   
-  - title: RDS (Risk Data Store)
-      link: "#"
-      tagline: "Banking and Risk Analytics application developed for Credit Suisse AG. Worked on manual testing, Playwright automation, API validation, SQL testing, and end-to-end risk data validation."
-
-    - title: MYRIAD (Manage Your Risk Intelligently And Dynamically)
-      link: "#"
-      tagline: "Enterprise risk management platform used for processing Trade, Risk, and Surface data across downstream systems. Performed functional, integration, API, and database testing."
-
-    - title: HRMS
-      link: "#"
-      tagline: "Web-based Human Resource Management System handling employee management, payroll, attendance, leave, recruitment, and performance tracking."
-
-    - title: rTracker
-      link: "#"
-      tagline: "Pharma Track & Trace system for supply chain tracking, government reporting, product verification, and data management for Alkem Laboratories."
-
-    - title: REOSYS - Total ERP
-      link: "#"
-      tagline: "Windows-based ERP application used for billing, inventory management, quotation handling, invoicing, stock management, and manufacturing workflows."
-
-    - title: wimaRts
-      link: "#"
-      tagline: "Warehouse Item Management and Real-Time Tracking System integrated with industrial cameras, PLCs, and printers for automation and vision inspection."
-
-    - title: iPRINT
-      link: "#"
-      tagline: "Industrial automation and vision inspection system used to automate production stages and generate real-time MIS reports using smart cameras and industrial devices."
+      - title: wimaRts
+        link: "#"
+        tagline: "Warehouse Item Management and Real-Time Tracking System integrated with industrial cameras, PLCs, and printers for automation and vision inspection."
+  
+      - title: iPRINT
+        link: "#"
+        tagline: "Industrial automation and vision inspection system used to automate production stages and generate real-time MIS reports using smart cameras and industrial devices."
 
 oss:
   title: Professional Contributions
